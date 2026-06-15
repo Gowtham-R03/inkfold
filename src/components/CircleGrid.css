@@ -1,0 +1,102 @@
+.cg {
+  background: var(--paper-deep);
+}
+
+.cg-stage {
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.cg-zoom {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform, opacity;
+}
+
+.cg-disc {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform, opacity;
+}
+
+.cg-ring {
+  position: absolute;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform;
+}
+
+.cg-orbit {
+  position: absolute;
+  border: 1.5px dashed rgba(26, 23, 20, 0.18);
+  border-radius: 50%;
+}
+
+.cg-item {
+  position: absolute;
+  font-family: var(--font-hand);
+  font-size: 21px;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  background: var(--paper);
+  border: 1px solid rgba(26, 23, 20, 0.15);
+  padding: 6px 16px;
+  border-radius: 999px;
+  box-shadow: 3px 4px 0 rgba(26, 23, 20, 0.08);
+  will-change: transform;
+}
+
+.cg-item-outer {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 16px;
+  background: var(--kraft);
+  color: var(--paper);
+  border: none;
+}
+
+.cg-center {
+  position: relative;
+  text-align: center;
+  z-index: 2;
+  will-change: transform;
+}
+
+.cg-center .hand {
+  font-size: 26px;
+}
+
+.cg-center h2 {
+  font-size: clamp(30px, 4vw, 52px);
+  font-style: italic;
+}
+
+.cg-outro {
+  position: absolute;
+  text-align: center;
+  opacity: 0;
+  z-index: 3;
+}
+
+.cg-outro .hand {
+  font-size: 26px;
+}
+
+.cg-outro h2 {
+  font-size: clamp(28px, 3.6vw, 46px);
+  font-style: italic;
+}

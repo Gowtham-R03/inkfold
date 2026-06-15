@@ -1,0 +1,144 @@
+.sketchbook {
+  background: var(--paper-deep);
+  overflow: hidden;
+}
+
+.sketchbook-frame {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+}
+
+.sketchbook-kicker {
+  position: absolute;
+  top: 64px;
+  left: 6vw;
+  font-size: 28px;
+}
+
+.sketchbook-track {
+  display: flex;
+  align-items: center;
+  gap: 8vw;
+  padding: 0 12vw;
+  will-change: transform;
+  width: max-content;
+}
+
+.spread {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  width: 70vw;
+  max-width: 860px;
+  flex-shrink: 0;
+}
+
+.spread-page {
+  background: var(--paper);
+  border: 1px solid rgba(26, 23, 20, 0.12);
+  box-shadow: 8px 10px 0 rgba(26, 23, 20, 0.08);
+  padding: 28px;
+  rotate: -1.2deg;
+  flex-shrink: 0;
+}
+
+.spread:nth-child(even) .spread-page {
+  rotate: 1.4deg;
+}
+
+.spread-art {
+  width: clamp(220px, 24vw, 330px);
+  height: auto;
+  display: block;
+}
+
+.spread-art path,
+.spread-art rect,
+.spread-art circle {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.spread-text {
+  max-width: 340px;
+}
+
+.spread-step {
+  font-size: 30px;
+  color: var(--accent);
+}
+
+.spread-title svg {
+  width: clamp(200px, 22vw, 300px);
+  height: auto;
+  display: block;
+  margin: 0 0 8px -4px;
+  overflow: visible;
+}
+
+.spread-title-text {
+  font-family: var(--font-hand);
+  font-size: 72px;
+  font-weight: 600;
+  fill: rgba(26, 23, 20, 0);
+  stroke: var(--ink);
+  stroke-width: 1.4;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.spread {
+  perspective: 900px;
+}
+
+.spread-page {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.spread-text p {
+  color: var(--ink-soft);
+  line-height: 1.7;
+  font-weight: 300;
+  font-size: 15px;
+}
+
+.sketchbook-spine {
+  position: absolute;
+  bottom: 42px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 26px;
+}
+
+.sketchbook-spine span {
+  width: 14px;
+  height: 5px;
+  border-radius: 3px;
+  background: var(--ink);
+  opacity: 0.25;
+  rotate: -20deg;
+}
+
+@media (max-width: 760px) {
+  .spread {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 82vw;
+    gap: 24px;
+  }
+}

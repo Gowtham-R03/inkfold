@@ -1,0 +1,143 @@
+.why {
+  background: var(--paper);
+  padding: 14vh 6vw 16vh;
+  perspective: 1200px;
+  overflow: hidden;
+}
+
+.why-unroll-zone {
+  position: relative;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.why-sheet {
+  background: var(--paper);
+  will-change: transform, clip-path;
+}
+
+/* the rolled-up tube that travels down as the sheet unrolls */
+.why-roll {
+  position: absolute;
+  left: -3%;
+  right: -3%;
+  top: 0;
+  height: 34px;
+  z-index: 3;
+  border-radius: 17px;
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      rgba(26, 23, 20, 0) 0 5px,
+      rgba(26, 23, 20, 0.06) 5px 7px
+    ),
+    linear-gradient(
+      to bottom,
+      #fffdf6 0%,
+      var(--paper-deep) 40%,
+      #cfc3ab 75%,
+      #a89c84 100%
+    );
+  box-shadow:
+    0 10px 22px rgba(26, 23, 20, 0.4),
+    inset 0 -4px 6px rgba(26, 23, 20, 0.25),
+    inset 0 3px 4px rgba(255, 253, 246, 0.9);
+  will-change: top, opacity, transform;
+}
+
+/* curled paper lip + soft shadow cast on the sheet below the tube */
+.why-roll::before {
+  content: "";
+  position: absolute;
+  left: 2%;
+  right: 2%;
+  bottom: -7px;
+  height: 7px;
+  border-radius: 0 0 10px 10px;
+  background: linear-gradient(to bottom, #b3a78f, #d8cdb6);
+}
+
+.why-roll::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -34px;
+  height: 28px;
+  background: linear-gradient(to bottom, rgba(26, 23, 20, 0.22), transparent);
+  filter: blur(3px);
+}
+
+.why-kicker {
+  font-size: 28px;
+  text-align: center;
+}
+
+.why-manifesto h2 {
+  text-align: center;
+  font-size: clamp(32px, 5vw, 62px);
+  line-height: 1.15;
+  margin: 14px 0 70px;
+  display: flex;
+  flex-direction: column;
+}
+
+.why-manifesto em {
+  font-style: italic;
+}
+
+.why-stats {
+  display: flex;
+  justify-content: center;
+  gap: clamp(30px, 7vw, 90px);
+  flex-wrap: wrap;
+}
+
+.why-stat {
+  text-align: center;
+  max-width: 200px;
+}
+
+.tally {
+  width: 90px;
+  height: 60px;
+  display: block;
+  margin: 0 auto;
+}
+
+.tally path {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 3.4;
+  stroke-linecap: round;
+}
+
+.tally .tally-strike {
+  stroke: var(--accent);
+}
+
+.why-stat-suffix {
+  display: inline-block;
+  font-family: var(--font-hand);
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 6px 0 4px;
+}
+
+.why-stat p {
+  font-size: 13.5px;
+  color: var(--ink-soft);
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+.why-fold-shadow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background: linear-gradient(to bottom, rgba(26, 23, 20, 0.07), transparent);
+  pointer-events: none;
+}

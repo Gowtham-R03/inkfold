@@ -1,0 +1,184 @@
+.contact {
+  min-height: 100vh;
+  background: var(--kraft);
+  color: var(--paper);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 14vh 6vw 40px;
+  overflow: hidden;
+}
+
+.contact-kicker {
+  font-size: 28px;
+}
+
+.contact-drips {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 100%;
+  height: 90px;
+  display: block;
+}
+
+.drip-band {
+  fill: var(--paper);
+}
+
+.drip {
+  fill: var(--kraft);
+  will-change: transform;
+}
+
+.wrinkle-flash {
+  position: fixed;
+  inset: 0;
+  z-index: 9100;
+  pointer-events: none;
+  opacity: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.012' numOctaves='3'/%3E%3CfeDiffuseLighting lighting-color='%23f5f0e6' surfaceScale='3'%3E%3CfeDistantLight azimuth='45' elevation='58'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23w)'/%3E%3C/svg%3E");
+  background-size: 400px;
+  mix-blend-mode: multiply;
+}
+
+.stamp-ring {
+  position: absolute;
+  inset: -8px;
+  border: 3px solid var(--accent);
+  border-radius: 12px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.stamp-drop {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  pointer-events: none;
+}
+
+.contact-title {
+  color: var(--paper);
+  font-size: clamp(44px, 8vw, 110px);
+  line-height: 1.02;
+  margin: 8px 0 22px;
+}
+
+.contact-title span {
+  display: inline-block;
+}
+
+.contact-title-next {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.contact-sub {
+  max-width: 440px;
+  color: rgba(245, 240, 230, 0.75);
+  font-weight: 300;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+.stamp-btn {
+  position: relative;
+  display: inline-block;
+  background: var(--accent);
+  color: var(--paper);
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-size: 21px;
+  padding: 20px 44px;
+  border-radius: 6px;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+  rotate: -1.5deg;
+  transition: box-shadow 0.15s ease, translate 0.15s ease;
+}
+
+.stamp-btn:active {
+  translate: 0 4px;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.35);
+}
+
+.contact-links {
+  display: flex;
+  gap: 34px;
+  margin-top: 38px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.contact-links a {
+  color: rgba(245, 240, 230, 0.85);
+  text-decoration: none;
+  font-size: 14px;
+  letter-spacing: 0.4px;
+  border-bottom: 1px dashed rgba(245, 240, 230, 0.4);
+  padding-bottom: 3px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.contact-links a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.contact-signature {
+  width: min(380px, 70vw);
+  margin-top: 46px;
+}
+
+.signature-path {
+  fill: none;
+  stroke: var(--paper);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.9;
+}
+
+text.signature-path {
+  font-family: var(--font-hand);
+  font-size: 74px;
+  font-weight: 600;
+}
+
+.signature-flourish {
+  stroke: var(--accent);
+  stroke-width: 2.4;
+}
+
+.crumple-btn {
+  margin-top: 30px;
+  background: none;
+  border: none;
+  color: rgba(245, 240, 230, 0.55);
+  font-size: 20px;
+  transition: color 0.2s ease;
+}
+
+.crumple-btn:hover {
+  color: var(--accent);
+}
+
+.contact-footer {
+  margin-top: 60px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12.5px;
+  color: rgba(245, 240, 230, 0.45);
+}
+
+.contact-footer .hand {
+  font-size: 17px;
+}

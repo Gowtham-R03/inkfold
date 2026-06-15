@@ -1,0 +1,85 @@
+.ring-section {
+  background: var(--paper);
+}
+
+.ring-stage {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+/* heading floats above the canvas so the ring gets the full viewport height */
+.ring-heading {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  padding-top: 64px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.ring-kicker {
+  font-size: 26px;
+}
+
+.ring-heading h2 {
+  font-size: clamp(26px, 3.6vw, 46px);
+  max-width: 760px;
+  margin: 6px auto 0;
+  line-height: 1.15;
+  padding: 0 20px;
+}
+
+.ring-canvas {
+  position: absolute !important;
+  inset: 0;
+}
+
+.ring-caption {
+  position: absolute;
+  bottom: 58px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  animation: caption-in 0.45s ease both;
+  pointer-events: none;
+}
+
+@keyframes caption-in {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+.ring-caption-label {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.ring-caption-note {
+  font-size: 22px;
+  color: var(--accent);
+}
+
+.ring-hint {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--ink-soft);
+  font-size: 18px;
+  opacity: 0.7;
+  pointer-events: none;
+}
